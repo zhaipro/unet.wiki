@@ -7,14 +7,26 @@ Welcome to the unet wiki!
 
 ## 入门
 
-原图
+原图：`im`
 
-目标
+<img src="https://raw.githubusercontent.com/zhaipro/unet/master/screenshots/14.jpg" height="256">
 
-分割头发
+目标：`mask`
 
-分割非头发
+<img src="https://raw.githubusercontent.com/zhaipro/unet/master/screenshots/mask.jpg" height="256">
+
+分割美发：`im * (mask / 255)`
+
+<img src="https://user-images.githubusercontent.com/8620842/59971125-c42f7680-95a8-11e9-82ab-d3c1d32825ed.jpg" height="256">
+
+分割非美发：`im * (1 - mask / 255)`
+
+<img src="https://user-images.githubusercontent.com/8620842/59971134-e6c18f80-95a8-11e9-9b47-46ac283c80e5.jpg" height="256">
 
 染发
 
+<img src="https://user-images.githubusercontent.com/8620842/59971189-f8576700-95a9-11e9-8e94-b807c12c4d4c.jpg" height="256">
+
 拼装
+
+<img src="https://raw.githubusercontent.com/zhaipro/unet/master/screenshots/h.14.jpg" height="256">
