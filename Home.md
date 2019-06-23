@@ -23,10 +23,14 @@ Welcome to the unet wiki!
 
 <img src="https://user-images.githubusercontent.com/8620842/59971134-e6c18f80-95a8-11e9-9b47-46ac283c80e5.jpg" height="256">
 
-染发
+染发：`x = balabala`
 
 <img src="https://user-images.githubusercontent.com/8620842/59971189-f8576700-95a9-11e9-8e94-b807c12c4d4c.jpg" height="256">
 
-拼装
+拼装：`im * (1 - mask / 255) + x * (mask / 255)`
 
 <img src="https://raw.githubusercontent.com/zhaipro/unet/master/screenshots/h.14.jpg" height="256">
+
+## 染发
+
+待续…
