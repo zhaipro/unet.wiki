@@ -27,7 +27,7 @@ Welcome to the unet wiki!
 
 <img src="https://user-images.githubusercontent.com/8620842/59971189-f8576700-95a9-11e9-8e94-b807c12c4d4c.jpg" height="256">
 
-拼装：`im * (1 - mask / 255) + f(im, mask)`
+拼装：`im * (1 - mask / 255) + f(im * (mask / 255), mask)`
 
 <img src="https://raw.githubusercontent.com/zhaipro/unet/master/screenshots/h.14.jpg" height="256">
 
