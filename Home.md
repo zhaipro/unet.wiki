@@ -9,7 +9,7 @@ Welcome to the unet wiki!
 
 原图
 
-分割
+目标
 
 分割头发
 
